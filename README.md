@@ -1,5 +1,8 @@
 # DeepClin 15 天 · 资深前端向 Agent 工程速成（feature/wulei）
 
+> 🌐 在线版（手机/电脑直接打开）：https://xhq52465840.github.io/deepclin-agent-plan/
+> 源码仓库：https://github.com/xhq52465840/deepclin-agent-plan
+
 > 定位：你已是资深前端，目标不是“看懂一个 demo”，而是 **15 天后能独立从零设计并交付一个完整的 LangChain / LangGraph 项目**（后端 Agent + 工具与安全边界 + 流式协议 + 持久化/回放 + 评测 + 部署，前端你本来就会）。
 >
 > 方法：**三条线并行** —— **① 官方文档/官方课程/官方示例（先建立正确 API 心智模型） → ② 逆向拆解 DeepClin（看生产级工程取舍） → ③ 每天并行造自己的 Capstone（`capstone/`，AgentLab，自己重写）**。只借鉴 DeepClin 设计模式，不复制代码。官方资料逐日映射见 [官方文档与案例学习路径.md](./官方文档与案例学习路径.md)。
